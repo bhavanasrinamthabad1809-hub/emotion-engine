@@ -64,7 +64,7 @@ Routing: This was the hardest part. I fixed collision errors, deleted old leftov
 
 
 ## flimware 
-going to use arundino ide
+python and c++ 
 
 
 
