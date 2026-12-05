@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 20.57h | 6 |
+| Week 3 | Tier 2 | 21.57h | 6 |
 
 ## Contents
 
@@ -196,13 +196,15 @@ added music and wrote the code now when i press the switch on pcb laptop recogni
 
 ### 2026-12-05: I made some changes based on your feedback. I split the software into two parts: ESP32 firmware in Arduino C++ for handling the buttons, LEDs and rotary encoder, and a Python program on my laptop for
 
-**1.37h**
+**2.37h**
 
 I made some changes based on your feedback. I split the software into two parts: ESP32 firmware in Arduino C++ for handling the buttons, LEDs and rotary encoder, and a Python program on my laptop for playing music.
 
 I've added the GPIO pin assignments from my KiCad schematic, button detection, LED animations and encoder control for changing the animation speed.
 
 Both programs communicate through USB serial, using the same five emotion names.
+
+forgot to lapse full time , so added the time 
 
 Thanks for the feedback! It really helped me organise things better :)
 
